@@ -1,4 +1,3 @@
-# Overlays with KDE
 While I am writing the main instructions on the readme which are only intended for Gnome, I received information (thanks Moonl1ighter) for KDE needing several different steps. These aren't going to be as in-depth as the rest of the instructions (because I use gnome) but can provide screenshots, and additional information.
 
 The window manager in Gnome has a contextual (in windows terms right click) menu where there is an option to always run on top. Tiling windows managers are different and require a bit more to keep on top of other windows. KDE has the windows in place of that context menu and it is hidden by default. A KDE widget will need to be installed from:
